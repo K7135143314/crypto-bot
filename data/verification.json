@@ -2,1185 +2,8 @@
   "version": 1,
   "timezone": "America/Chicago",
   "retentionDays": 30,
-  "updatedAt": "2026-12-17T00:55:00.374Z",
+  "updatedAt": "2026-12-17T07:14:07.797Z",
   "runs": [
-    {
-      "generatedAt": "2026-11-17T02:54:45.444Z",
-      "pinnedBlock": "58468525",
-      "readOnly": true,
-      "executionAuthorized": false,
-      "referenceError": "",
-      "results": [
-        {
-          "market": "WETH/USDC",
-          "status": "QUOTE_REJECT",
-          "indicatedSpreadBps": 26.3273,
-          "buyDex": "uniswap",
-          "sellDex": "aerodrome",
-          "buyPool": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
-          "sellPool": "0xcdac0d6c6c59727a65f871236188350531885c43",
-          "exactPoolMatch": true,
-          "poolDiagnosis": null,
-          "buyPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 100,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "sellPoolMatch": {
-            "variant": "AERODROME_CLASSIC",
-            "feeTier": null,
-            "tickSpacing": null,
-            "stable": false
-          },
-          "bestTradeSizeUsdc": "100",
-          "bestEstimatedNetUsdc": "-0.335454",
-          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": 7,
-          "tradeSizesRequested": 7,
-          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
-          "rows": [
-            {
-              "sizeUsdc": "100",
-              "receivedBaseToken": "0.055162821383849704",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "99.9733",
-              "grossProfitUsdc": "-0.0267",
-              "grossReturnBps": -2.67,
-              "modeledCostsUsdc": "0.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.05",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.1",
-                "mevReserve": "0.1"
-              },
-              "estimatedNetUsdc": "-0.335454",
-              "netReturnBps": -33.54,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0
-            },
-            {
-              "sizeUsdc": "250",
-              "receivedBaseToken": "0.137902623031769724",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "249.853251",
-              "grossProfitUsdc": "-0.146749",
-              "grossReturnBps": -5.86,
-              "modeledCostsUsdc": "0.683754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.125",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.25",
-                "mevReserve": "0.25"
-              },
-              "estimatedNetUsdc": "-0.830503",
-              "netReturnBps": -33.22,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 3.19
-            },
-            {
-              "sizeUsdc": "500",
-              "receivedBaseToken": "0.275790479235803307",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "499.440059",
-              "grossProfitUsdc": "-0.559941",
-              "grossReturnBps": -11.19,
-              "modeledCostsUsdc": "1.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.5",
-                "mevReserve": "0.5"
-              },
-              "estimatedNetUsdc": "-1.868695",
-              "netReturnBps": -37.37,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 8.52
-            },
-            {
-              "sizeUsdc": "1000",
-              "receivedBaseToken": "0.551521900647175751",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "997.816049",
-              "grossProfitUsdc": "-2.183951",
-              "grossReturnBps": -21.83,
-              "modeledCostsUsdc": "2.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "1",
-                "mevReserve": "1"
-              },
-              "estimatedNetUsdc": "-4.742705",
-              "netReturnBps": -47.42,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 19.16
-            },
-            {
-              "sizeUsdc": "2500",
-              "receivedBaseToken": "1.37836200661200809",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "2486.593498",
-              "grossProfitUsdc": "-13.406502",
-              "grossReturnBps": -53.62,
-              "modeledCostsUsdc": "6.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "1.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "2.5",
-                "mevReserve": "2.5"
-              },
-              "estimatedNetUsdc": "-19.715256",
-              "netReturnBps": -78.86,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 50.95
-            },
-            {
-              "sizeUsdc": "5000",
-              "receivedBaseToken": "2.755249490441202197",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "4946.922133",
-              "grossProfitUsdc": "-53.077867",
-              "grossReturnBps": -106.15,
-              "modeledCostsUsdc": "12.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "2.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "5",
-                "mevReserve": "5"
-              },
-              "estimatedNetUsdc": "-65.636621",
-              "netReturnBps": -131.27,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 103.48
-            },
-            {
-              "sizeUsdc": "10000",
-              "receivedBaseToken": "5.504095157361231176",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "9789.532893",
-              "grossProfitUsdc": "-210.467107",
-              "grossReturnBps": -210.46,
-              "modeledCostsUsdc": "25.058754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "10",
-                "mevReserve": "10"
-              },
-              "estimatedNetUsdc": "-235.525861",
-              "netReturnBps": -235.52,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 207.79
-            }
-          ]
-        },
-        {
-          "market": "WETH/USDC",
-          "status": "QUOTE_REJECT",
-          "indicatedSpreadBps": 25.9035,
-          "buyDex": "uniswap",
-          "sellDex": "aerodrome",
-          "buyPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-          "sellPool": "0xcdac0d6c6c59727a65f871236188350531885c43",
-          "exactPoolMatch": true,
-          "poolDiagnosis": null,
-          "buyPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 500,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "sellPoolMatch": {
-            "variant": "AERODROME_CLASSIC",
-            "feeTier": null,
-            "tickSpacing": null,
-            "stable": false
-          },
-          "bestTradeSizeUsdc": "100",
-          "bestEstimatedNetUsdc": "-0.410933",
-          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": 7,
-          "tradeSizesRequested": 7,
-          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
-          "rows": [
-            {
-              "sizeUsdc": "100",
-              "receivedBaseToken": "0.055121165869997333",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "99.897821",
-              "grossProfitUsdc": "-0.102179",
-              "grossReturnBps": -10.21,
-              "modeledCostsUsdc": "0.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.05",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.1",
-                "mevReserve": "0.1"
-              },
-              "estimatedNetUsdc": "-0.410933",
-              "netReturnBps": -41.09,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0
-            },
-            {
-              "sizeUsdc": "250",
-              "receivedBaseToken": "0.13780286329142322",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "249.672592",
-              "grossProfitUsdc": "-0.327408",
-              "grossReturnBps": -13.09,
-              "modeledCostsUsdc": "0.683754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.125",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.25",
-                "mevReserve": "0.25"
-              },
-              "estimatedNetUsdc": "-1.011162",
-              "netReturnBps": -40.44,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 2.88
-            },
-            {
-              "sizeUsdc": "500",
-              "receivedBaseToken": "0.275605555304449709",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "499.105494",
-              "grossProfitUsdc": "-0.894506",
-              "grossReturnBps": -17.89,
-              "modeledCostsUsdc": "1.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.5",
-                "mevReserve": "0.5"
-              },
-              "estimatedNetUsdc": "-2.20326",
-              "netReturnBps": -44.06,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 7.68
-            },
-            {
-              "sizeUsdc": "1000",
-              "receivedBaseToken": "0.551210425496589805",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "997.253606",
-              "grossProfitUsdc": "-2.746394",
-              "grossReturnBps": -27.46,
-              "modeledCostsUsdc": "2.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "1",
-                "mevReserve": "1"
-              },
-              "estimatedNetUsdc": "-5.305148",
-              "netReturnBps": -53.05,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 17.25
-            },
-            {
-              "sizeUsdc": "2500",
-              "receivedBaseToken": "1.378020925424698547",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "2485.981119",
-              "grossProfitUsdc": "-14.018881",
-              "grossReturnBps": -56.07,
-              "modeledCostsUsdc": "6.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "1.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "2.5",
-                "mevReserve": "2.5"
-              },
-              "estimatedNetUsdc": "-20.327635",
-              "netReturnBps": -81.31,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 45.86
-            },
-            {
-              "sizeUsdc": "5000",
-              "receivedBaseToken": "2.756024723297116211",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "4948.300797",
-              "grossProfitUsdc": "-51.699203",
-              "grossReturnBps": -103.39,
-              "modeledCostsUsdc": "12.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "2.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "5",
-                "mevReserve": "5"
-              },
-              "estimatedNetUsdc": "-64.257957",
-              "netReturnBps": -128.51,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 93.18
-            },
-            {
-              "sizeUsdc": "10000",
-              "receivedBaseToken": "5.511980937662372802",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "9803.294339",
-              "grossProfitUsdc": "-196.705661",
-              "grossReturnBps": -196.7,
-              "modeledCostsUsdc": "25.058754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "10",
-                "mevReserve": "10"
-              },
-              "estimatedNetUsdc": "-221.764415",
-              "netReturnBps": -221.76,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 186.49
-            }
-          ]
-        },
-        {
-          "market": "AERO/USDC",
-          "status": "QUOTE_REJECT",
-          "indicatedSpreadBps": 20.79,
-          "buyDex": "uniswap",
-          "sellDex": "aerodrome",
-          "buyPool": "0xe5b5f522e98b5a2baae212d4da66b865b781db97",
-          "sellPool": "0x6cdcb1c4a4d1c3c6d054b27ac5b77e89eafb971d",
-          "exactPoolMatch": true,
-          "poolDiagnosis": null,
-          "buyPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 500,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "sellPoolMatch": {
-            "variant": "AERODROME_CLASSIC",
-            "feeTier": null,
-            "tickSpacing": null,
-            "stable": false
-          },
-          "bestTradeSizeUsdc": "100",
-          "bestEstimatedNetUsdc": "-0.517148",
-          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": 7,
-          "tradeSizesRequested": 7,
-          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
-          "rows": [
-            {
-              "sizeUsdc": "100",
-              "receivedBaseToken": "230.740699309634266021",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "99.791606",
-              "grossProfitUsdc": "-0.208394",
-              "grossReturnBps": -20.83,
-              "modeledCostsUsdc": "0.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.05",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.1",
-                "mevReserve": "0.1"
-              },
-              "estimatedNetUsdc": "-0.517148",
-              "netReturnBps": -51.71,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0
-            },
-            {
-              "sizeUsdc": "250",
-              "receivedBaseToken": "576.345620863743143433",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "249.239813",
-              "grossProfitUsdc": "-0.760187",
-              "grossReturnBps": -30.4,
-              "modeledCostsUsdc": "0.683754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.125",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.25",
-                "mevReserve": "0.25"
-              },
-              "estimatedNetUsdc": "-1.443941",
-              "netReturnBps": -57.75,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 9.57
-            },
-            {
-              "sizeUsdc": "500",
-              "receivedBaseToken": "1151.011558364797490972",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "497.685816",
-              "grossProfitUsdc": "-2.314184",
-              "grossReturnBps": -46.28,
-              "modeledCostsUsdc": "1.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.5",
-                "mevReserve": "0.5"
-              },
-              "estimatedNetUsdc": "-3.622938",
-              "netReturnBps": -72.45,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 25.45
-            },
-            {
-              "sizeUsdc": "1000",
-              "receivedBaseToken": "2295.359275234462308352",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "992.222576",
-              "grossProfitUsdc": "-7.777424",
-              "grossReturnBps": -77.77,
-              "modeledCostsUsdc": "2.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "1",
-                "mevReserve": "1"
-              },
-              "estimatedNetUsdc": "-10.336178",
-              "netReturnBps": -103.36,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 56.94
-            },
-            {
-              "sizeUsdc": "2500",
-              "receivedBaseToken": "5689.232456928334660904",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "2457.337834",
-              "grossProfitUsdc": "-42.662166",
-              "grossReturnBps": -170.64,
-              "modeledCostsUsdc": "6.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "1.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "2.5",
-                "mevReserve": "2.5"
-              },
-              "estimatedNetUsdc": "-48.97092",
-              "netReturnBps": -195.88,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 149.81
-            },
-            {
-              "sizeUsdc": "5000",
-              "receivedBaseToken": "11220.194176642106339149",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "4840.00995",
-              "grossProfitUsdc": "-159.99005",
-              "grossReturnBps": -319.98,
-              "modeledCostsUsdc": "12.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "2.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "5",
-                "mevReserve": "5"
-              },
-              "estimatedNetUsdc": "-172.548804",
-              "netReturnBps": -345.09,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 299.15
-            },
-            {
-              "sizeUsdc": "10000",
-              "receivedBaseToken": "21857.237425872194308613",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "9404.939979",
-              "grossProfitUsdc": "-595.060021",
-              "grossReturnBps": -595.06,
-              "modeledCostsUsdc": "25.058754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "10",
-                "mevReserve": "10"
-              },
-              "estimatedNetUsdc": "-620.118775",
-              "netReturnBps": -620.11,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 574.23
-            }
-          ]
-        },
-        {
-          "market": "cbBTC/USDC",
-          "status": "QUOTE_REJECT",
-          "indicatedSpreadBps": 8.865,
-          "buyDex": "aerodrome",
-          "sellDex": "uniswap",
-          "buyPool": "0x4e962bb3889bf030368f56810a9c96b83cb3e778",
-          "sellPool": "0xec558e484cc9f2210714e345298fdc53b253c27d",
-          "exactPoolMatch": true,
-          "poolDiagnosis": null,
-          "buyPoolMatch": {
-            "variant": "AERODROME_SLIPSTREAM_V1",
-            "feeTier": null,
-            "tickSpacing": 100,
-            "stable": null
-          },
-          "sellPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 3000,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "bestTradeSizeUsdc": "100",
-          "bestEstimatedNetUsdc": "-0.555784",
-          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": 7,
-          "tradeSizesRequested": 7,
-          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
-          "rows": [
-            {
-              "sizeUsdc": "100",
-              "receivedBaseToken": "0.00155045",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "99.75297",
-              "grossProfitUsdc": "-0.24703",
-              "grossReturnBps": -24.7,
-              "modeledCostsUsdc": "0.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.05",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.1",
-                "mevReserve": "0.1"
-              },
-              "estimatedNetUsdc": "-0.555784",
-              "netReturnBps": -55.57,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0
-            },
-            {
-              "sizeUsdc": "250",
-              "receivedBaseToken": "0.00387598",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "249.369934",
-              "grossProfitUsdc": "-0.630066",
-              "grossReturnBps": -25.2,
-              "modeledCostsUsdc": "0.683754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.125",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.25",
-                "mevReserve": "0.25"
-              },
-              "estimatedNetUsdc": "-1.31382",
-              "netReturnBps": -52.55,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0.5
-            },
-            {
-              "sizeUsdc": "500",
-              "receivedBaseToken": "0.00775146",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "498.692856",
-              "grossProfitUsdc": "-1.307144",
-              "grossReturnBps": -26.14,
-              "modeledCostsUsdc": "1.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.5",
-                "mevReserve": "0.5"
-              },
-              "estimatedNetUsdc": "-2.615898",
-              "netReturnBps": -52.31,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 1.44
-            },
-            {
-              "sizeUsdc": "1000",
-              "receivedBaseToken": "0.01550089",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "997.196399",
-              "grossProfitUsdc": "-2.803601",
-              "grossReturnBps": -28.03,
-              "modeledCostsUsdc": "2.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "1",
-                "mevReserve": "1"
-              },
-              "estimatedNetUsdc": "-5.362355",
-              "netReturnBps": -53.62,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 3.33
-            },
-            {
-              "sizeUsdc": "2500",
-              "receivedBaseToken": "0.03873695",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "2491.5672",
-              "grossProfitUsdc": "-8.4328",
-              "grossReturnBps": -33.73,
-              "modeledCostsUsdc": "6.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "1.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "2.5",
-                "mevReserve": "2.5"
-              },
-              "estimatedNetUsdc": "-14.741554",
-              "netReturnBps": -58.96,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 9.03
-            },
-            {
-              "sizeUsdc": "5000",
-              "receivedBaseToken": "0.07742371",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "4978.437527",
-              "grossProfitUsdc": "-21.562473",
-              "grossReturnBps": -43.12,
-              "modeledCostsUsdc": "12.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "2.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "5",
-                "mevReserve": "5"
-              },
-              "estimatedNetUsdc": "-34.121227",
-              "netReturnBps": -68.24,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 18.42
-            },
-            {
-              "sizeUsdc": "10000",
-              "receivedBaseToken": "0.15464773",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "9938.175102",
-              "grossProfitUsdc": "-61.824898",
-              "grossReturnBps": -61.82,
-              "modeledCostsUsdc": "25.058754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "10",
-                "mevReserve": "10"
-              },
-              "estimatedNetUsdc": "-86.883652",
-              "netReturnBps": -86.88,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 37.12
-            }
-          ]
-        },
-        {
-          "market": "cbBTC/USDC",
-          "status": "QUOTE_REJECT",
-          "indicatedSpreadBps": 8.2959,
-          "buyDex": "aerodrome",
-          "sellDex": "uniswap",
-          "buyPool": "0x3e66e55e97ce60096f74b7c475e8249f2d31a9fb",
-          "sellPool": "0xec558e484cc9f2210714e345298fdc53b253c27d",
-          "exactPoolMatch": true,
-          "poolDiagnosis": null,
-          "buyPoolMatch": {
-            "variant": "AERODROME_SLIPSTREAM_V1",
-            "feeTier": null,
-            "tickSpacing": 2000,
-            "stable": null
-          },
-          "sellPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 3000,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "bestTradeSizeUsdc": "100",
-          "bestEstimatedNetUsdc": "-0.599665",
-          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": 7,
-          "tradeSizesRequested": 7,
-          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
-          "rows": [
-            {
-              "sizeUsdc": "100",
-              "receivedBaseToken": "0.00154976",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "99.709089",
-              "grossProfitUsdc": "-0.290911",
-              "grossReturnBps": -29.09,
-              "modeledCostsUsdc": "0.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.05",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.1",
-                "mevReserve": "0.1"
-              },
-              "estimatedNetUsdc": "-0.599665",
-              "netReturnBps": -59.96,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0
-            },
-            {
-              "sizeUsdc": "250",
-              "receivedBaseToken": "0.00387214",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "249.122788",
-              "grossProfitUsdc": "-0.877212",
-              "grossReturnBps": -35.08,
-              "modeledCostsUsdc": "0.683754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.125",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.25",
-                "mevReserve": "0.25"
-              },
-              "estimatedNetUsdc": "-1.560966",
-              "netReturnBps": -62.43,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 5.99
-            },
-            {
-              "sizeUsdc": "500",
-              "receivedBaseToken": "0.00773671",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "497.743691",
-              "grossProfitUsdc": "-2.256309",
-              "grossReturnBps": -45.12,
-              "modeledCostsUsdc": "1.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.5",
-                "mevReserve": "0.5"
-              },
-              "estimatedNetUsdc": "-3.565063",
-              "netReturnBps": -71.3,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 16.03
-            },
-            {
-              "sizeUsdc": "1000",
-              "receivedBaseToken": "0.01544323",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "993.48793",
-              "grossProfitUsdc": "-6.51207",
-              "grossReturnBps": -65.12,
-              "modeledCostsUsdc": "2.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "1",
-                "mevReserve": "1"
-              },
-              "estimatedNetUsdc": "-9.070824",
-              "netReturnBps": -90.7,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 36.03
-            },
-            {
-              "sizeUsdc": "2500",
-              "receivedBaseToken": "0.03838344",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "2468.835995",
-              "grossProfitUsdc": "-31.164005",
-              "grossReturnBps": -124.65,
-              "modeledCostsUsdc": "6.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "1.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "2.5",
-                "mevReserve": "2.5"
-              },
-              "estimatedNetUsdc": "-37.472759",
-              "netReturnBps": -149.89,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 95.56
-            },
-            {
-              "sizeUsdc": "5000",
-              "receivedBaseToken": "0.07602954",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "4888.843174",
-              "grossProfitUsdc": "-111.156826",
-              "grossReturnBps": -222.31,
-              "modeledCostsUsdc": "12.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "2.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "5",
-                "mevReserve": "5"
-              },
-              "estimatedNetUsdc": "-123.71558",
-              "netReturnBps": -247.43,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 193.22
-            },
-            {
-              "sizeUsdc": "10000",
-              "receivedBaseToken": "0.14919311",
-              "baseTokenDecimals": 8,
-              "finalUsdc": "9588.045334",
-              "grossProfitUsdc": "-411.954666",
-              "grossReturnBps": -411.95,
-              "modeledCostsUsdc": "25.058754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "10",
-                "mevReserve": "10"
-              },
-              "estimatedNetUsdc": "-437.01342",
-              "netReturnBps": -437.01,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 382.86
-            }
-          ]
-        },
-        {
-          "market": "WETH/USDC",
-          "status": "QUOTE_REJECT",
-          "indicatedSpreadBps": 29.8808,
-          "buyDex": "aerodrome",
-          "sellDex": "uniswap",
-          "buyPool": "0xb2cc224c1c9fee385f8ad6a55b4d94e92359dc59",
-          "sellPool": "0x0b1c2dcbbfa744ebd3fc17ff1a96a1e1eb4b2d69",
-          "exactPoolMatch": true,
-          "poolDiagnosis": null,
-          "buyPoolMatch": {
-            "variant": "AERODROME_SLIPSTREAM_V1",
-            "feeTier": null,
-            "tickSpacing": 100,
-            "stable": null
-          },
-          "sellPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 10000,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "bestTradeSizeUsdc": "100",
-          "bestEstimatedNetUsdc": "-0.962983",
-          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": 7,
-          "tradeSizesRequested": 7,
-          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
-          "rows": [
-            {
-              "sizeUsdc": "100",
-              "receivedBaseToken": "0.055154484833929716",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "99.345771",
-              "grossProfitUsdc": "-0.654229",
-              "grossReturnBps": -65.42,
-              "modeledCostsUsdc": "0.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.05",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.1",
-                "mevReserve": "0.1"
-              },
-              "estimatedNetUsdc": "-0.962983",
-              "netReturnBps": -96.29,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0
-            },
-            {
-              "sizeUsdc": "250",
-              "receivedBaseToken": "0.137880581336638089",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "248.345445",
-              "grossProfitUsdc": "-1.654555",
-              "grossReturnBps": -66.18,
-              "modeledCostsUsdc": "0.683754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.125",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.25",
-                "mevReserve": "0.25"
-              },
-              "estimatedNetUsdc": "-2.338309",
-              "netReturnBps": -93.53,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 0.76
-            },
-            {
-              "sizeUsdc": "500",
-              "receivedBaseToken": "0.275742395556412662",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "496.627627",
-              "grossProfitUsdc": "-3.372373",
-              "grossReturnBps": -67.44,
-              "modeledCostsUsdc": "1.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "0.5",
-                "mevReserve": "0.5"
-              },
-              "estimatedNetUsdc": "-4.681127",
-              "netReturnBps": -93.62,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 2.02
-            },
-            {
-              "sizeUsdc": "1000",
-              "receivedBaseToken": "0.551409737969795018",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "993.002294",
-              "grossProfitUsdc": "-6.997706",
-              "grossReturnBps": -69.97,
-              "modeledCostsUsdc": "2.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "0.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "1",
-                "mevReserve": "1"
-              },
-              "estimatedNetUsdc": "-9.55646",
-              "netReturnBps": -95.56,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 4.55
-            },
-            {
-              "sizeUsdc": "2500",
-              "receivedBaseToken": "1.377961752652613072",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "2480.610459",
-              "grossProfitUsdc": "-19.389541",
-              "grossReturnBps": -77.55,
-              "modeledCostsUsdc": "6.308754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "1.25",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "2.5",
-                "mevReserve": "2.5"
-              },
-              "estimatedNetUsdc": "-25.698295",
-              "netReturnBps": -102.79,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 12.13
-            },
-            {
-              "sizeUsdc": "5000",
-              "receivedBaseToken": "2.75405023723959527",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "4954.916176",
-              "grossProfitUsdc": "-45.083824",
-              "grossReturnBps": -90.16,
-              "modeledCostsUsdc": "12.558754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "2.5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "5",
-                "mevReserve": "5"
-              },
-              "estimatedNetUsdc": "-57.642578",
-              "netReturnBps": -115.28,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 24.74
-            },
-            {
-              "sizeUsdc": "10000",
-              "receivedBaseToken": "5.500622661141942991",
-              "baseTokenDecimals": 18,
-              "finalUsdc": "9884.709288",
-              "grossProfitUsdc": "-115.290712",
-              "grossReturnBps": -115.29,
-              "modeledCostsUsdc": "25.058754",
-              "costBreakdownUsdc": {
-                "flashLoanPremium": "5",
-                "l2GasReserve": "0.008754",
-                "l1DataFeeReserve": "0.05",
-                "slippageReserve": "10",
-                "mevReserve": "10"
-              },
-              "estimatedNetUsdc": "-140.349466",
-              "netReturnBps": -140.34,
-              "decision": "REJECT_RAW_LOSS",
-              "relativeQuoteDeteriorationBps": 49.87
-            }
-          ]
-        },
-        {
-          "market": "WETH/USDC",
-          "status": "UNSUPPORTED_POOL_VARIANT",
-          "indicatedSpreadBps": 30.1561,
-          "buyDex": "aerodrome",
-          "sellDex": "uniswap",
-          "buyPool": "0x3fe04a59ebd38cf06080a6f60a98d124eb59392a",
-          "sellPool": "0x0b1c2dcbbfa744ebd3fc17ff1a96a1e1eb4b2d69",
-          "exactPoolMatch": false,
-          "poolDiagnosis": "BUY_POOL_UNMATCHED",
-          "buyPoolMatch": null,
-          "sellPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 10000,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "bestTradeSizeUsdc": null,
-          "bestEstimatedNetUsdc": null,
-          "reason": "One or both pool addresses did not match an approved on-chain factory/fee tier.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": null,
-          "tradeSizesRequested": null,
-          "quoteComparisonNote": "",
-          "rows": []
-        },
-        {
-          "market": "cbBTC/USDC",
-          "status": "UNSUPPORTED_POOL_VARIANT",
-          "indicatedSpreadBps": 7.0474,
-          "buyDex": "aerodrome",
-          "sellDex": "uniswap",
-          "buyPool": "0x160d7e9d948b16c163332a277b393c288408eb12",
-          "sellPool": "0xec558e484cc9f2210714e345298fdc53b253c27d",
-          "exactPoolMatch": false,
-          "poolDiagnosis": "BUY_POOL_UNMATCHED",
-          "buyPoolMatch": null,
-          "sellPoolMatch": {
-            "variant": "UNISWAP_V3",
-            "feeTier": 3000,
-            "tickSpacing": null,
-            "stable": null
-          },
-          "bestTradeSizeUsdc": null,
-          "bestEstimatedNetUsdc": null,
-          "reason": "One or both pool addresses did not match an approved on-chain factory/fee tier.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": null,
-          "tradeSizesRequested": null,
-          "quoteComparisonNote": "",
-          "rows": []
-        },
-        {
-          "market": "cbBTC/USDC",
-          "status": "UNSUPPORTED_DEX",
-          "indicatedSpreadBps": 8.5048,
-          "buyDex": "aero",
-          "sellDex": "uniswap",
-          "buyPool": "0x784e539f15ca2d19449a6311c5dab6cf37d8f1ba",
-          "sellPool": "0xec558e484cc9f2210714e345298fdc53b253c27d",
-          "exactPoolMatch": false,
-          "poolDiagnosis": null,
-          "buyPoolMatch": null,
-          "sellPoolMatch": null,
-          "bestTradeSizeUsdc": null,
-          "bestEstimatedNetUsdc": null,
-          "reason": "At least one exchange has no approved on-chain adapter.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": null,
-          "tradeSizesRequested": null,
-          "quoteComparisonNote": "",
-          "rows": []
-        },
-        {
-          "market": "VIRTUAL/WETH",
-          "status": "UNSUPPORTED_MARKET",
-          "indicatedSpreadBps": null,
-          "buyDex": null,
-          "sellDex": null,
-          "buyPool": null,
-          "sellPool": null,
-          "exactPoolMatch": false,
-          "poolDiagnosis": null,
-          "buyPoolMatch": null,
-          "sellPoolMatch": null,
-          "bestTradeSizeUsdc": null,
-          "bestEstimatedNetUsdc": null,
-          "reason": "Non-USDC cost/quote adapter pending.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": null,
-          "tradeSizesRequested": null,
-          "quoteComparisonNote": "",
-          "rows": []
-        },
-        {
-          "market": "WETH/USDT",
-          "status": "UNSUPPORTED_MARKET",
-          "indicatedSpreadBps": null,
-          "buyDex": null,
-          "sellDex": null,
-          "buyPool": null,
-          "sellPool": null,
-          "exactPoolMatch": false,
-          "poolDiagnosis": null,
-          "buyPoolMatch": null,
-          "sellPoolMatch": null,
-          "bestTradeSizeUsdc": null,
-          "bestEstimatedNetUsdc": null,
-          "reason": "Non-USDC cost/quote adapter pending.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": null,
-          "tradeSizesRequested": null,
-          "quoteComparisonNote": "",
-          "rows": []
-        },
-        {
-          "market": "USDC/USDT",
-          "status": "UNSUPPORTED_MARKET",
-          "indicatedSpreadBps": null,
-          "buyDex": null,
-          "sellDex": null,
-          "buyPool": null,
-          "sellPool": null,
-          "exactPoolMatch": false,
-          "poolDiagnosis": null,
-          "buyPoolMatch": null,
-          "sellPoolMatch": null,
-          "bestTradeSizeUsdc": null,
-          "bestEstimatedNetUsdc": null,
-          "reason": "Non-USDC cost/quote adapter pending.",
-          "atomicSimulation": "NOT_RUN",
-          "tradeSizesQuoted": null,
-          "tradeSizesRequested": null,
-          "quoteComparisonNote": "",
-          "rows": []
-        }
-      ]
-    },
     {
       "generatedAt": "2026-11-17T11:46:44.792Z",
       "pinnedBlock": "58628119",
@@ -69717,6 +68540,964 @@
           "bestTradeSizeUsdc": null,
           "bestEstimatedNetUsdc": null,
           "reason": "At least one exchange has no approved on-chain adapter.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": null,
+          "tradeSizesRequested": null,
+          "quoteComparisonNote": "",
+          "rows": []
+        },
+        {
+          "market": "VIRTUAL/WETH",
+          "status": "UNSUPPORTED_MARKET",
+          "indicatedSpreadBps": null,
+          "buyDex": null,
+          "sellDex": null,
+          "buyPool": null,
+          "sellPool": null,
+          "exactPoolMatch": false,
+          "poolDiagnosis": null,
+          "buyPoolMatch": null,
+          "sellPoolMatch": null,
+          "bestTradeSizeUsdc": null,
+          "bestEstimatedNetUsdc": null,
+          "reason": "Non-USDC cost/quote adapter pending.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": null,
+          "tradeSizesRequested": null,
+          "quoteComparisonNote": "",
+          "rows": []
+        },
+        {
+          "market": "WETH/USDT",
+          "status": "UNSUPPORTED_MARKET",
+          "indicatedSpreadBps": null,
+          "buyDex": null,
+          "sellDex": null,
+          "buyPool": null,
+          "sellPool": null,
+          "exactPoolMatch": false,
+          "poolDiagnosis": null,
+          "buyPoolMatch": null,
+          "sellPoolMatch": null,
+          "bestTradeSizeUsdc": null,
+          "bestEstimatedNetUsdc": null,
+          "reason": "Non-USDC cost/quote adapter pending.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": null,
+          "tradeSizesRequested": null,
+          "quoteComparisonNote": "",
+          "rows": []
+        },
+        {
+          "market": "USDC/USDT",
+          "status": "UNSUPPORTED_MARKET",
+          "indicatedSpreadBps": null,
+          "buyDex": null,
+          "sellDex": null,
+          "buyPool": null,
+          "sellPool": null,
+          "exactPoolMatch": false,
+          "poolDiagnosis": null,
+          "buyPoolMatch": null,
+          "sellPoolMatch": null,
+          "bestTradeSizeUsdc": null,
+          "bestEstimatedNetUsdc": null,
+          "reason": "Non-USDC cost/quote adapter pending.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": null,
+          "tradeSizesRequested": null,
+          "quoteComparisonNote": "",
+          "rows": []
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-17T07:14:04.440Z",
+      "pinnedBlock": "71506318",
+      "readOnly": true,
+      "executionAuthorized": false,
+      "referenceError": "",
+      "results": [
+        {
+          "market": "WETH/USDC",
+          "status": "QUOTE_REJECT",
+          "indicatedSpreadBps": 32.2245,
+          "buyDex": "uniswap",
+          "sellDex": "aerodrome",
+          "buyPool": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5",
+          "sellPool": "0xcdac0d6c6c59727a65f871236188350531885c43",
+          "exactPoolMatch": true,
+          "poolDiagnosis": null,
+          "buyPoolMatch": {
+            "variant": "UNISWAP_V3",
+            "feeTier": 100,
+            "tickSpacing": null,
+            "stable": null
+          },
+          "sellPoolMatch": {
+            "variant": "AERODROME_CLASSIC",
+            "feeTier": null,
+            "tickSpacing": null,
+            "stable": false
+          },
+          "bestTradeSizeUsdc": "100",
+          "bestEstimatedNetUsdc": "-0.35583",
+          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": 7,
+          "tradeSizesRequested": 7,
+          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
+          "rows": [
+            {
+              "sizeUsdc": "100",
+              "receivedBaseToken": "0.071161270636200398",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "99.95096",
+              "grossProfitUsdc": "-0.04904",
+              "grossReturnBps": -4.9,
+              "modeledCostsUsdc": "0.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.05",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.1",
+                "mevReserve": "0.1"
+              },
+              "estimatedNetUsdc": "-0.35583",
+              "netReturnBps": -35.58,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 0
+            },
+            {
+              "sizeUsdc": "250",
+              "receivedBaseToken": "0.177886812694257127",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "249.64561",
+              "grossProfitUsdc": "-0.35439",
+              "grossReturnBps": -14.17,
+              "modeledCostsUsdc": "0.68179",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.125",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.25",
+                "mevReserve": "0.25"
+              },
+              "estimatedNetUsdc": "-1.03618",
+              "netReturnBps": -41.44,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 9.27
+            },
+            {
+              "sizeUsdc": "500",
+              "receivedBaseToken": "0.355720852969208957",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "498.522954",
+              "grossProfitUsdc": "-1.477046",
+              "grossReturnBps": -29.54,
+              "modeledCostsUsdc": "1.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.5",
+                "mevReserve": "0.5"
+              },
+              "estimatedNetUsdc": "-2.783836",
+              "netReturnBps": -55.67,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 24.64
+            },
+            {
+              "sizeUsdc": "1000",
+              "receivedBaseToken": "0.711228033761700796",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "993.983261",
+              "grossProfitUsdc": "-6.016739",
+              "grossReturnBps": -60.16,
+              "modeledCostsUsdc": "2.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "1",
+                "mevReserve": "1"
+              },
+              "estimatedNetUsdc": "-8.573529",
+              "netReturnBps": -85.73,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 55.26
+            },
+            {
+              "sizeUsdc": "2500",
+              "receivedBaseToken": "1.776477771375452333",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "2462.279301",
+              "grossProfitUsdc": "-37.720699",
+              "grossReturnBps": -150.88,
+              "modeledCostsUsdc": "6.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "1.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "2.5",
+                "mevReserve": "2.5"
+              },
+              "estimatedNetUsdc": "-44.027489",
+              "netReturnBps": -176.1,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 145.98
+            },
+            {
+              "sizeUsdc": "5000",
+              "receivedBaseToken": "3.547527306004061909",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "4850.597491",
+              "grossProfitUsdc": "-149.402509",
+              "grossReturnBps": -298.8,
+              "modeledCostsUsdc": "12.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "2.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "5",
+                "mevReserve": "5"
+              },
+              "estimatedNetUsdc": "-161.959299",
+              "netReturnBps": -323.91,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 293.9
+            },
+            {
+              "sizeUsdc": "10000",
+              "receivedBaseToken": "7.070838047210617358",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "9415.007915",
+              "grossProfitUsdc": "-584.992085",
+              "grossReturnBps": -584.99,
+              "modeledCostsUsdc": "25.05679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "10",
+                "mevReserve": "10"
+              },
+              "estimatedNetUsdc": "-610.048875",
+              "netReturnBps": -610.04,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 580.09
+            }
+          ]
+        },
+        {
+          "market": "WETH/USDC",
+          "status": "QUOTE_REJECT",
+          "indicatedSpreadBps": 31.2495,
+          "buyDex": "uniswap",
+          "sellDex": "aerodrome",
+          "buyPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+          "sellPool": "0xcdac0d6c6c59727a65f871236188350531885c43",
+          "exactPoolMatch": true,
+          "poolDiagnosis": null,
+          "buyPoolMatch": {
+            "variant": "UNISWAP_V3",
+            "feeTier": 500,
+            "tickSpacing": null,
+            "stable": null
+          },
+          "sellPoolMatch": {
+            "variant": "AERODROME_CLASSIC",
+            "feeTier": null,
+            "tickSpacing": null,
+            "stable": false
+          },
+          "bestTradeSizeUsdc": "100",
+          "bestEstimatedNetUsdc": "-0.399937",
+          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": 7,
+          "tradeSizesRequested": 7,
+          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
+          "rows": [
+            {
+              "sizeUsdc": "100",
+              "receivedBaseToken": "0.071129850798150285",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "99.906853",
+              "grossProfitUsdc": "-0.093147",
+              "grossReturnBps": -9.31,
+              "modeledCostsUsdc": "0.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.05",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.1",
+                "mevReserve": "0.1"
+              },
+              "estimatedNetUsdc": "-0.399937",
+              "netReturnBps": -39.99,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 0
+            },
+            {
+              "sizeUsdc": "250",
+              "receivedBaseToken": "0.177824362966078546",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "249.558091",
+              "grossProfitUsdc": "-0.441909",
+              "grossReturnBps": -17.67,
+              "modeledCostsUsdc": "0.68179",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.125",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.25",
+                "mevReserve": "0.25"
+              },
+              "estimatedNetUsdc": "-1.123699",
+              "netReturnBps": -44.94,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 8.36
+            },
+            {
+              "sizeUsdc": "500",
+              "receivedBaseToken": "0.355647845837984514",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "498.420923",
+              "grossProfitUsdc": "-1.579077",
+              "grossReturnBps": -31.58,
+              "modeledCostsUsdc": "1.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.5",
+                "mevReserve": "0.5"
+              },
+              "estimatedNetUsdc": "-2.885867",
+              "netReturnBps": -57.71,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 22.27
+            },
+            {
+              "sizeUsdc": "1000",
+              "receivedBaseToken": "0.711292171325413331",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "994.0724",
+              "grossProfitUsdc": "-5.9276",
+              "grossReturnBps": -59.27,
+              "modeledCostsUsdc": "2.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "1",
+                "mevReserve": "1"
+              },
+              "estimatedNetUsdc": "-8.48439",
+              "netReturnBps": -84.84,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 49.96
+            },
+            {
+              "sizeUsdc": "2500",
+              "receivedBaseToken": "1.778204026207046284",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "2464.639065",
+              "grossProfitUsdc": "-35.360935",
+              "grossReturnBps": -141.44,
+              "modeledCostsUsdc": "6.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "1.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "2.5",
+                "mevReserve": "2.5"
+              },
+              "estimatedNetUsdc": "-41.667725",
+              "netReturnBps": -166.67,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 132.13
+            },
+            {
+              "sizeUsdc": "5000",
+              "receivedBaseToken": "3.556320048876851795",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "4862.293795",
+              "grossProfitUsdc": "-137.706205",
+              "grossReturnBps": -275.41,
+              "modeledCostsUsdc": "12.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "2.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "5",
+                "mevReserve": "5"
+              },
+              "estimatedNetUsdc": "-150.262995",
+              "netReturnBps": -300.52,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 266.1
+            },
+            {
+              "sizeUsdc": "10000",
+              "receivedBaseToken": "7.111271133096745714",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "9466.002081",
+              "grossProfitUsdc": "-533.997919",
+              "grossReturnBps": -533.99,
+              "modeledCostsUsdc": "25.05679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "10",
+                "mevReserve": "10"
+              },
+              "estimatedNetUsdc": "-559.054709",
+              "netReturnBps": -559.05,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 524.68
+            }
+          ]
+        },
+        {
+          "market": "WETH/USDC",
+          "status": "QUOTE_REJECT",
+          "indicatedSpreadBps": 39.5128,
+          "buyDex": "uniswap",
+          "sellDex": "aerodrome",
+          "buyPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+          "sellPool": "0xcdac0d6c6c59727a65f871236188350531885c43",
+          "exactPoolMatch": true,
+          "poolDiagnosis": null,
+          "buyPoolMatch": {
+            "variant": "UNISWAP_V3",
+            "feeTier": 3000,
+            "tickSpacing": null,
+            "stable": null
+          },
+          "sellPoolMatch": {
+            "variant": "AERODROME_CLASSIC",
+            "feeTier": null,
+            "tickSpacing": null,
+            "stable": false
+          },
+          "bestTradeSizeUsdc": "100",
+          "bestEstimatedNetUsdc": "-0.567559",
+          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": 7,
+          "tradeSizesRequested": 7,
+          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
+          "rows": [
+            {
+              "sizeUsdc": "100",
+              "receivedBaseToken": "0.071010443828037358",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "99.739231",
+              "grossProfitUsdc": "-0.260769",
+              "grossReturnBps": -26.07,
+              "modeledCostsUsdc": "0.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.05",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.1",
+                "mevReserve": "0.1"
+              },
+              "estimatedNetUsdc": "-0.567559",
+              "netReturnBps": -56.75,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 0
+            },
+            {
+              "sizeUsdc": "250",
+              "receivedBaseToken": "0.17752605411326729",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "249.140027",
+              "grossProfitUsdc": "-0.859973",
+              "grossReturnBps": -34.39,
+              "modeledCostsUsdc": "0.68179",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.125",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.25",
+                "mevReserve": "0.25"
+              },
+              "estimatedNetUsdc": "-1.541763",
+              "netReturnBps": -61.67,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 8.32
+            },
+            {
+              "sizeUsdc": "500",
+              "receivedBaseToken": "0.355051923370601553",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "497.588089",
+              "grossProfitUsdc": "-2.411911",
+              "grossReturnBps": -48.23,
+              "modeledCostsUsdc": "1.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.5",
+                "mevReserve": "0.5"
+              },
+              "estimatedNetUsdc": "-3.718701",
+              "netReturnBps": -74.37,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 22.16
+            },
+            {
+              "sizeUsdc": "1000",
+              "receivedBaseToken": "0.710103107318625927",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "992.419815",
+              "grossProfitUsdc": "-7.580185",
+              "grossReturnBps": -75.8,
+              "modeledCostsUsdc": "2.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "1",
+                "mevReserve": "1"
+              },
+              "estimatedNetUsdc": "-10.136975",
+              "netReturnBps": -101.36,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 49.73
+            },
+            {
+              "sizeUsdc": "2500",
+              "receivedBaseToken": "1.775252222650334451",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "2460.603956",
+              "grossProfitUsdc": "-39.396044",
+              "grossReturnBps": -157.58,
+              "modeledCostsUsdc": "6.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "1.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "2.5",
+                "mevReserve": "2.5"
+              },
+              "estimatedNetUsdc": "-45.702834",
+              "netReturnBps": -182.81,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 131.51
+            },
+            {
+              "sizeUsdc": "5000",
+              "receivedBaseToken": "3.550485959967222787",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "4854.533334",
+              "grossProfitUsdc": "-145.466666",
+              "grossReturnBps": -290.93,
+              "modeledCostsUsdc": "12.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "2.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "5",
+                "mevReserve": "5"
+              },
+              "estimatedNetUsdc": "-158.023456",
+              "netReturnBps": -316.04,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 264.86
+            },
+            {
+              "sizeUsdc": "10000",
+              "receivedBaseToken": "7.100897979755552757",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "9452.922392",
+              "grossProfitUsdc": "-547.077608",
+              "grossReturnBps": -547.07,
+              "modeledCostsUsdc": "25.05679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "10",
+                "mevReserve": "10"
+              },
+              "estimatedNetUsdc": "-572.134398",
+              "netReturnBps": -572.13,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 521
+            }
+          ]
+        },
+        {
+          "market": "AERO/USDC",
+          "status": "QUOTE_REJECT",
+          "indicatedSpreadBps": 12.0265,
+          "buyDex": "aerodrome",
+          "sellDex": "uniswap",
+          "buyPool": "0x6cdcb1c4a4d1c3c6d054b27ac5b77e89eafb971d",
+          "sellPool": "0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+          "exactPoolMatch": true,
+          "poolDiagnosis": null,
+          "buyPoolMatch": {
+            "variant": "AERODROME_CLASSIC",
+            "feeTier": null,
+            "tickSpacing": null,
+            "stable": false
+          },
+          "sellPoolMatch": {
+            "variant": "UNISWAP_V3",
+            "feeTier": 500,
+            "tickSpacing": null,
+            "stable": null
+          },
+          "bestTradeSizeUsdc": "100",
+          "bestEstimatedNetUsdc": "-0.63828",
+          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": 7,
+          "tradeSizesRequested": 7,
+          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
+          "rows": [
+            {
+              "sizeUsdc": "100",
+              "receivedBaseToken": "299.654015975566575744",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "99.66851",
+              "grossProfitUsdc": "-0.33149",
+              "grossReturnBps": -33.14,
+              "modeledCostsUsdc": "0.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.05",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.1",
+                "mevReserve": "0.1"
+              },
+              "estimatedNetUsdc": "-0.63828",
+              "netReturnBps": -63.82,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 0
+            },
+            {
+              "sizeUsdc": "250",
+              "receivedBaseToken": "749.03798495213280341",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "248.87609",
+              "grossProfitUsdc": "-1.12391",
+              "grossReturnBps": -44.95,
+              "modeledCostsUsdc": "0.68179",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.125",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.25",
+                "mevReserve": "0.25"
+              },
+              "estimatedNetUsdc": "-1.8057",
+              "netReturnBps": -72.22,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 11.81
+            },
+            {
+              "sizeUsdc": "500",
+              "receivedBaseToken": "1497.752565026964931813",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "496.742415",
+              "grossProfitUsdc": "-3.257585",
+              "grossReturnBps": -65.15,
+              "modeledCostsUsdc": "1.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.5",
+                "mevReserve": "0.5"
+              },
+              "estimatedNetUsdc": "-4.564375",
+              "netReturnBps": -91.28,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 32.01
+            },
+            {
+              "sizeUsdc": "1000",
+              "receivedBaseToken": "2994.212347983507021237",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "989.419399",
+              "grossProfitUsdc": "-10.580601",
+              "grossReturnBps": -105.8,
+              "modeledCostsUsdc": "2.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "1",
+                "mevReserve": "1"
+              },
+              "estimatedNetUsdc": "-13.137391",
+              "netReturnBps": -131.37,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 72.66
+            },
+            {
+              "sizeUsdc": "2500",
+              "receivedBaseToken": "7475.851720720742180481",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "2443.26656",
+              "grossProfitUsdc": "-56.73344",
+              "grossReturnBps": -226.93,
+              "modeledCostsUsdc": "6.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "1.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "2.5",
+                "mevReserve": "2.5"
+              },
+              "estimatedNetUsdc": "-63.04023",
+              "netReturnBps": -252.16,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 193.79
+            },
+            {
+              "sizeUsdc": "5000",
+              "receivedBaseToken": "14919.550621212764020131",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "4787.856457",
+              "grossProfitUsdc": "-212.143543",
+              "grossReturnBps": -424.28,
+              "modeledCostsUsdc": "12.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "2.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "5",
+                "mevReserve": "5"
+              },
+              "estimatedNetUsdc": "-224.700333",
+              "netReturnBps": -449.4,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 391.14
+            },
+            {
+              "sizeUsdc": "10000",
+              "receivedBaseToken": "29711.316122850604795613",
+              "baseTokenDecimals": 18,
+              "finalUsdc": "9193.895639",
+              "grossProfitUsdc": "-806.104361",
+              "grossReturnBps": -806.1,
+              "modeledCostsUsdc": "25.05679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "10",
+                "mevReserve": "10"
+              },
+              "estimatedNetUsdc": "-831.161151",
+              "netReturnBps": -831.16,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 772.96
+            }
+          ]
+        },
+        {
+          "market": "cbBTC/USDC",
+          "status": "QUOTE_REJECT",
+          "indicatedSpreadBps": 5.37,
+          "buyDex": "aerodrome",
+          "sellDex": "uniswap",
+          "buyPool": "0x4e962bb3889bf030368f56810a9c96b83cb3e778",
+          "sellPool": "0xec558e484cc9f2210714e345298fdc53b253c27d",
+          "exactPoolMatch": true,
+          "poolDiagnosis": null,
+          "buyPoolMatch": {
+            "variant": "AERODROME_SLIPSTREAM_V1",
+            "feeTier": null,
+            "tickSpacing": 100,
+            "stable": null
+          },
+          "sellPoolMatch": {
+            "variant": "UNISWAP_V3",
+            "feeTier": 3000,
+            "tickSpacing": null,
+            "stable": null
+          },
+          "bestTradeSizeUsdc": "100",
+          "bestEstimatedNetUsdc": "-0.650754",
+          "reason": "Pinned-block read-only round-trip quote after modeled costs; atomic simulation not run.",
+          "atomicSimulation": "NOT_RUN",
+          "tradeSizesQuoted": 7,
+          "tradeSizesRequested": 7,
+          "quoteComparisonNote": "Relative deterioration is gross round-trip return difference versus the smallest quoted size; it includes liquidity, pool fees and token rounding, not a pure price-impact estimate.",
+          "rows": [
+            {
+              "sizeUsdc": "100",
+              "receivedBaseToken": "0.00221647",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "99.656036",
+              "grossProfitUsdc": "-0.343964",
+              "grossReturnBps": -34.39,
+              "modeledCostsUsdc": "0.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.05",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.1",
+                "mevReserve": "0.1"
+              },
+              "estimatedNetUsdc": "-0.650754",
+              "netReturnBps": -65.07,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 0
+            },
+            {
+              "sizeUsdc": "250",
+              "receivedBaseToken": "0.00554042",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "249.100131",
+              "grossProfitUsdc": "-0.899869",
+              "grossReturnBps": -35.99,
+              "modeledCostsUsdc": "0.68179",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.125",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.25",
+                "mevReserve": "0.25"
+              },
+              "estimatedNetUsdc": "-1.581659",
+              "netReturnBps": -63.26,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 1.6
+            },
+            {
+              "sizeUsdc": "500",
+              "receivedBaseToken": "0.01107827",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "498.066331",
+              "grossProfitUsdc": "-1.933669",
+              "grossReturnBps": -38.67,
+              "modeledCostsUsdc": "1.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "0.5",
+                "mevReserve": "0.5"
+              },
+              "estimatedNetUsdc": "-3.240459",
+              "netReturnBps": -64.8,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 4.28
+            },
+            {
+              "sizeUsdc": "1000",
+              "receivedBaseToken": "0.02214627",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "995.595692",
+              "grossProfitUsdc": "-4.404308",
+              "grossReturnBps": -44.04,
+              "modeledCostsUsdc": "2.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "0.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "1",
+                "mevReserve": "1"
+              },
+              "estimatedNetUsdc": "-6.961098",
+              "netReturnBps": -69.61,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 9.65
+            },
+            {
+              "sizeUsdc": "2500",
+              "receivedBaseToken": "0.05528879",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "2484.967386",
+              "grossProfitUsdc": "-15.032614",
+              "grossReturnBps": -60.13,
+              "modeledCostsUsdc": "6.30679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "1.25",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "2.5",
+                "mevReserve": "2.5"
+              },
+              "estimatedNetUsdc": "-21.339404",
+              "netReturnBps": -85.35,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 25.74
+            },
+            {
+              "sizeUsdc": "5000",
+              "receivedBaseToken": "0.11032221",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "4956.585002",
+              "grossProfitUsdc": "-43.414998",
+              "grossReturnBps": -86.82,
+              "modeledCostsUsdc": "12.55679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "2.5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "5",
+                "mevReserve": "5"
+              },
+              "estimatedNetUsdc": "-55.971788",
+              "netReturnBps": -111.94,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 52.43
+            },
+            {
+              "sizeUsdc": "10000",
+              "receivedBaseToken": "0.21962542",
+              "baseTokenDecimals": 8,
+              "finalUsdc": "9859.993765",
+              "grossProfitUsdc": "-140.006235",
+              "grossReturnBps": -140,
+              "modeledCostsUsdc": "25.05679",
+              "costBreakdownUsdc": {
+                "flashLoanPremium": "5",
+                "l2GasReserve": "0.00679",
+                "l1DataFeeReserve": "0.05",
+                "slippageReserve": "10",
+                "mevReserve": "10"
+              },
+              "estimatedNetUsdc": "-165.063025",
+              "netReturnBps": -165.06,
+              "decision": "REJECT_RAW_LOSS",
+              "relativeQuoteDeteriorationBps": 105.61
+            }
+          ]
+        },
+        {
+          "market": "WETH/USDC",
+          "status": "UNSUPPORTED_POOL_VARIANT",
+          "indicatedSpreadBps": 37.0109,
+          "buyDex": "uniswap",
+          "sellDex": "aerodrome",
+          "buyPool": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+          "sellPool": "0xcdac0d6c6c59727a65f871236188350531885c43",
+          "exactPoolMatch": false,
+          "poolDiagnosis": "BUY_POOL_UNMATCHED",
+          "buyPoolMatch": null,
+          "sellPoolMatch": {
+            "variant": "AERODROME_CLASSIC",
+            "feeTier": null,
+            "tickSpacing": null,
+            "stable": false
+          },
+          "bestTradeSizeUsdc": null,
+          "bestEstimatedNetUsdc": null,
+          "reason": "One or both pool addresses did not match an approved on-chain factory/fee tier.",
           "atomicSimulation": "NOT_RUN",
           "tradeSizesQuoted": null,
           "tradeSizesRequested": null,
